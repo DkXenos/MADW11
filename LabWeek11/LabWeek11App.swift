@@ -12,7 +12,9 @@ import SwiftData
 struct LabWeek11App: App {
     var sharedModelContainer: ModelContainer = {
         let schema = Schema([
-            Item.self,
+            Company.self,
+            Project.self,
+            Employee.self
         ])
         let modelConfiguration = ModelConfiguration(schema: schema, isStoredInMemoryOnly: false)
 
